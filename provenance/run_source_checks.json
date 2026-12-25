@@ -1,0 +1,1490 @@
+[
+  {
+    "run": "adult24_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "captive_loo_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/local_plan.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/run_local.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 31,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.46.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.30.0",
+      "glmnet": "5.0",
+      "filelock": "1.0.3",
+      "jsonlite": "2.0.0",
+      "dplyr": "1.2.1"
+    },
+    "R": "R version 4.4.3 (2025-02-28)"
+  },
+  {
+    "run": "final48_v2",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 17,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "full48_colab_native_v2_shard1of6",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "full48_colab_native_v2_shard2of6",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "full48_colab_native_v2_shard3of6",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "full48_colab_native_v2_shard4of6",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "full48_colab_native_v2_shard5of6",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "full48_colab_native_v2_shard6of6",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "genes_maturity_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/local_plan.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/run_local.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 31,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.46.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.30.0",
+      "glmnet": "5.0",
+      "filelock": "1.0.3",
+      "jsonlite": "2.0.0",
+      "dplyr": "1.2.1"
+    },
+    "R": "R version 4.4.3 (2025-02-28)"
+  },
+  {
+    "run": "genes_size_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/local_plan.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/run_local.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 31,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.46.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.30.0",
+      "glmnet": "5.0",
+      "filelock": "1.0.3",
+      "jsonlite": "2.0.0",
+      "dplyr": "1.2.1"
+    },
+    "R": "R version 4.4.3 (2025-02-28)"
+  },
+  {
+    "run": "juvenile_simple_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/juvenile_simple.R",
+        "match": true
+      }
+    ],
+    "matched": 1,
+    "mismatched": 0,
+    "packages": [],
+    "R": "R version 4.4.3 (2025-02-28)"
+  },
+  {
+    "run": "mature37_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 18,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.52.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.36.0",
+      "glmnet": "5.2"
+    },
+    "R": "R version 4.6.1 (2026-06-24)"
+  },
+  {
+    "run": "pooled53_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/local_plan.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/run_local.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 31,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.46.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.30.0",
+      "glmnet": "5.0",
+      "filelock": "1.0.3",
+      "jsonlite": "2.0.0",
+      "dplyr": "1.2.1"
+    },
+    "R": "R version 4.4.3 (2025-02-28)"
+  },
+  {
+    "run": "split80_local_v1",
+    "source_checks": [
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/local_plan.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/execution/run_local.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+        "match": true
+      },
+      {
+        "source": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+        "match": true
+      }
+    ],
+    "matched": 31,
+    "mismatched": 0,
+    "packages": {
+      "DESeq2": "1.46.0",
+      "WGCNA": "1.74",
+      "mixOmics": "6.30.0",
+      "glmnet": "5.0",
+      "filelock": "1.0.3",
+      "jsonlite": "2.0.0",
+      "dplyr": "1.2.1"
+    },
+    "R": "R version 4.4.3 (2025-02-28)"
+  }
+]

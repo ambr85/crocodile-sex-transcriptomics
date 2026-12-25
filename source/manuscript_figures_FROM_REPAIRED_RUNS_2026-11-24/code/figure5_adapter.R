@@ -1,0 +1,5 @@
+read_revision <- function(n) read.csv(file.path(revision_root,"data",n),stringsAsFactors=FALSE)
+perf <- read_revision("figure5_performance.csv");mat <- read_revision("figure5_maturity.csv");pred <- read_revision("figure5_predictions.csv");freq <- read_revision("figure5_recurrence.csv");nb<-read_revision("figure5_nb32.csv")
+pred$Correct_0.5 <- as.logical(pred$Correct_0_5)
+make_object <- function(t) list(metadata_known=unique(pred[pred$Trial==t,c("Sample","Sex","Maturity","Site")]),nested_performance_overall=perf[perf$Trial==t,],nested_performance_by_maturity=mat[mat$Trial==t,],nested_predictions_all=pred[pred$Trial==t,],nested_feature_frequency_all=freq[freq$Trial==t,],ANIMAL_031_TOKEN_projection_all=nb[nb$Trial==t,],parameters=list(ANIMAL_031_TOKEN_used_for_training=FALSE,ZP1_excluded=t=="T3"))
+glmnet_t2<-make_object("T2");glmnet_t3<-make_object("T3")

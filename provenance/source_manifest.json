@@ -1,0 +1,839 @@
+[
+  {
+    "path": "source/Mature_Panel_Dimorphism_Review_2026-12-15/S7_numbered_references.txt",
+    "target": "Mature_Panel_Dimorphism_Review_2026-12-15/S7_numbered_references.txt",
+    "role": "literature reference text required by final S7 exporter; no animal data",
+    "source_sha256": "54f4942aee03f94ea19004d4c7b1a330d41bd31f4b80a1faf65ace0061dc3b11",
+    "source_md5": "53600ad6501f2d4160f7837f8dfd8797",
+    "original_utf8_text_sha256": "54f4942aee03f94ea19004d4c7b1a330d41bd31f4b80a1faf65ace0061dc3b11",
+    "public_sha256": "54f4942aee03f94ea19004d4c7b1a330d41bd31f4b80a1faf65ace0061dc3b11"
+  },
+  {
+    "path": "source/Mature_Panel_Dimorphism_Review_2026-12-15/build_figures.py",
+    "target": "Mature_Panel_Dimorphism_Review_2026-12-15/build_figures.py",
+    "role": "final mature-panel S7/S8 literature/figure code",
+    "source_sha256": "90f710c5840960d875753fc464f18299be9f9ff25a3d035c12784bda192e28c2",
+    "source_md5": "92ce658628425577199ceeb8df1d2cdc",
+    "original_utf8_text_sha256": "90f710c5840960d875753fc464f18299be9f9ff25a3d035c12784bda192e28c2",
+    "public_sha256": "90f710c5840960d875753fc464f18299be9f9ff25a3d035c12784bda192e28c2"
+  },
+  {
+    "path": "source/Mature_Panel_Dimorphism_Review_2026-12-15/simplify_S7.py",
+    "target": "Mature_Panel_Dimorphism_Review_2026-12-15/simplify_S7.py",
+    "role": "final mature-panel S7/S8 literature/figure code",
+    "source_sha256": "c9210b86b2802adc0d04e55501052bce14243d2687b5f82bce9bc4e4b8dbd9b2",
+    "source_md5": "8367e066f62f14d86bfcb71826baae14",
+    "original_utf8_text_sha256": "c9210b86b2802adc0d04e55501052bce14243d2687b5f82bce9bc4e4b8dbd9b2",
+    "public_sha256": "c9210b86b2802adc0d04e55501052bce14243d2687b5f82bce9bc4e4b8dbd9b2"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/01_recover_frozen.R",
+    "target": "Supplementary_Developmental_Context/01_Scripts/01_recover_frozen.R",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "b46dd63b81f0d503f59af69c974c02ecd2e8328a3a01461ee5f56a0d629d0db1",
+    "source_md5": "1754122f9ee4a7c84c2621802271bd19",
+    "original_utf8_text_sha256": "b46dd63b81f0d503f59af69c974c02ecd2e8328a3a01461ee5f56a0d629d0db1",
+    "public_sha256": "4c553de169b45fc19fc83587b32769e7014153b8bc95ebdd6a80be965262044d"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/02_cohort_registry.py",
+    "target": "Supplementary_Developmental_Context/01_Scripts/02_cohort_registry.py",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "0e6f2d611c9916540aebf792351d4fe14d75964c05a8ada51b05547d4392f242",
+    "source_md5": "8050a428eb0b06c9a486cb9f3e228f4b",
+    "original_utf8_text_sha256": "0e6f2d611c9916540aebf792351d4fe14d75964c05a8ada51b05547d4392f242",
+    "public_sha256": "f7adf66d0902505d0ea49dc6c1289e32e024a3752f2af4c347c8f41d584c8d9c"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/03_full_dimensional_tests.R",
+    "target": "Supplementary_Developmental_Context/01_Scripts/03_full_dimensional_tests.R",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "89b22e28dd32732871ae3e0e7caa707f36304082b90f9223c8909043d2e5459d",
+    "source_md5": "11128479519b52989503f5cf2b14728e",
+    "original_utf8_text_sha256": "89b22e28dd32732871ae3e0e7caa707f36304082b90f9223c8909043d2e5459d",
+    "public_sha256": "89b22e28dd32732871ae3e0e7caa707f36304082b90f9223c8909043d2e5459d"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/04_figures.py",
+    "target": "Supplementary_Developmental_Context/01_Scripts/04_figures.py",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "61241163e5d0cce031721fa9b850f15518cf88bbb691426c4b8575707d58e228",
+    "source_md5": "fdbd1c481b945f7cfd57af570c88bac7",
+    "original_utf8_text_sha256": "61241163e5d0cce031721fa9b850f15518cf88bbb691426c4b8575707d58e228",
+    "public_sha256": "65c3cb59c01aaa80e01184d0368fb9e2dc9263d570d6618307c0ee69a27a460d"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/05_site_residualization_check.R",
+    "target": "Supplementary_Developmental_Context/01_Scripts/05_site_residualization_check.R",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "f3930622f3e974b4d01308fe1cdc1b0ca637527f76c56134c1af92cfecd8d40d",
+    "source_md5": "19e8ecaf8e59a1a8f6a15d34598efdd5",
+    "original_utf8_text_sha256": "f3930622f3e974b4d01308fe1cdc1b0ca637527f76c56134c1af92cfecd8d40d",
+    "public_sha256": "42564d7616ca815228464b1537fa37ec9e7444a16e9bf4e9e100055ee3d3f830"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/05_validate_frozen.R",
+    "target": "Supplementary_Developmental_Context/01_Scripts/05_validate_frozen.R",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "d953f7f3f639a40447fb92872deea25e374bb60a77fec9146bb4831b29e5ab49",
+    "source_md5": "1b1c8ffd5b26d9266944018fad5277a4",
+    "original_utf8_text_sha256": "d953f7f3f639a40447fb92872deea25e374bb60a77fec9146bb4831b29e5ab49",
+    "public_sha256": "d953f7f3f639a40447fb92872deea25e374bb60a77fec9146bb4831b29e5ab49"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/06_write_reports.py",
+    "target": "Supplementary_Developmental_Context/01_Scripts/06_write_reports.py",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "6637f15540708120ce8dc3b9eabef81bd07cd1d0cde03830bbcfde879322db32",
+    "source_md5": "903563e8b8e5e6fe861d3ec8ff4a1ab1",
+    "original_utf8_text_sha256": "6637f15540708120ce8dc3b9eabef81bd07cd1d0cde03830bbcfde879322db32",
+    "public_sha256": "89485ebca8cb075949e039b2800c6fe9eba46cf03cd3990ccb6affee56500a98"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/07_verify_package.py",
+    "target": "Supplementary_Developmental_Context/01_Scripts/07_verify_package.py",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "463dd1beb160d99197189a01e0235fb7d852336288fd3e40c89e432409762ebe",
+    "source_md5": "6aeb10681b44e1ae10eb89d98cb3c3dc",
+    "original_utf8_text_sha256": "463dd1beb160d99197189a01e0235fb7d852336288fd3e40c89e432409762ebe",
+    "public_sha256": "fdb9215c0240a55608c4361750bebc622136268ad54f25e70536ae2cbdbb4008"
+  },
+  {
+    "path": "source/Supplementary_Developmental_Context/01_Scripts/run_supplement.py",
+    "target": "Supplementary_Developmental_Context/01_Scripts/run_supplement.py",
+    "role": "frozen developmental context; original correction family includes non-manuscript contexts",
+    "source_sha256": "a6de1219873e7f2f3aba940a007775a9c21e964da62ebe9e3d21bdb571cb8fb3",
+    "source_md5": "617398cd1645100690f1c9e3ea76ef77",
+    "original_utf8_text_sha256": "a6de1219873e7f2f3aba940a007775a9c21e964da62ebe9e3d21bdb571cb8fb3",
+    "public_sha256": "a6de1219873e7f2f3aba940a007775a9c21e964da62ebe9e3d21bdb571cb8fb3"
+  },
+  {
+    "path": "source/Supplementary_Figure_S6_RNA48/generate_S6.py",
+    "target": "Supplementary_Figure_S6_RNA48/generate_S6.py",
+    "role": "final standalone S6 export",
+    "source_sha256": "f3a201a8c447f03d85c8105f87287629ed452fa99a73822522eac45e473742e5",
+    "source_md5": "1f60f0f021ab3cac249ed9d02da2f5cf",
+    "original_utf8_text_sha256": "f3a201a8c447f03d85c8105f87287629ed452fa99a73822522eac45e473742e5",
+    "public_sha256": "f3a201a8c447f03d85c8105f87287629ed452fa99a73822522eac45e473742e5"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/01_provenance.R",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/01_provenance.R",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "8832c74e416d7cd2bb8c64b6706f088268f423cbfef7eefa10776040a3067e2c",
+    "source_md5": "e9cf132ff8ec952ba3be89641b06b49c",
+    "original_utf8_text_sha256": "8832c74e416d7cd2bb8c64b6706f088268f423cbfef7eefa10776040a3067e2c",
+    "public_sha256": "8832c74e416d7cd2bb8c64b6706f088268f423cbfef7eefa10776040a3067e2c"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/02_annotation_enrichment.R",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/02_annotation_enrichment.R",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "eb0f296e896c9179f068d943f232309c7059268deee3ab1c7d8f654ff3da1285",
+    "source_md5": "13898c63c7de5f5f2e8d19e28a86e8e9",
+    "original_utf8_text_sha256": "eb0f296e896c9179f068d943f232309c7059268deee3ab1c7d8f654ff3da1285",
+    "public_sha256": "eb0f296e896c9179f068d943f232309c7059268deee3ab1c7d8f654ff3da1285"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/02b_ranked_background_sensitivity.R",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/02b_ranked_background_sensitivity.R",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "4d4714b878876e1b45c12a796f73b0235ad346bd2f4ef5651364606937318487",
+    "source_md5": "e7486e565b1c20c3154d47d6e6282683",
+    "original_utf8_text_sha256": "4d4714b878876e1b45c12a796f73b0235ad346bd2f4ef5651364606937318487",
+    "public_sha256": "4d4714b878876e1b45c12a796f73b0235ad346bd2f4ef5651364606937318487"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/03_select_maps.py",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/03_select_maps.py",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "93130bfc5bec736ea2850d0cc19f9e9ff4ed43256759b673b23695fa8ed30c0e",
+    "source_md5": "cd50f8b455b1cc67654583decedb945b",
+    "original_utf8_text_sha256": "93130bfc5bec736ea2850d0cc19f9e9ff4ed43256759b673b23695fa8ed30c0e",
+    "public_sha256": "93130bfc5bec736ea2850d0cc19f9e9ff4ed43256759b673b23695fa8ed30c0e"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/04_figures.py",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/04_figures.py",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "2a6aeae57fc9b1c2b30c7a1a365d75bfca0f383abb19c44c5ed135da3be43e8e",
+    "source_md5": "0af399029f248ceb65d934a03d08470b",
+    "original_utf8_text_sha256": "2a6aeae57fc9b1c2b30c7a1a365d75bfca0f383abb19c44c5ed135da3be43e8e",
+    "public_sha256": "2a6aeae57fc9b1c2b30c7a1a365d75bfca0f383abb19c44c5ed135da3be43e8e"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/05_validate.py",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/05_validate.py",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "fa59ea475bff82938e5f800f5daf7ae53f984cfb937953b6b5943b42175e8dcf",
+    "source_md5": "2e0c9f72d1993051de19e5c81fcc80fe",
+    "original_utf8_text_sha256": "fa59ea475bff82938e5f800f5daf7ae53f984cfb937953b6b5943b42175e8dcf",
+    "public_sha256": "fa59ea475bff82938e5f800f5daf7ae53f984cfb937953b6b5943b42175e8dcf"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/06_report.py",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/06_report.py",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "0d6d1c170cf442a9f9add0456c415ecc11714de1307eba9f8a717761542d987f",
+    "source_md5": "adbaa63f03d09612c654743df4021d3f",
+    "original_utf8_text_sha256": "0d6d1c170cf442a9f9add0456c415ecc11714de1307eba9f8a717761542d987f",
+    "public_sha256": "0d6d1c170cf442a9f9add0456c415ecc11714de1307eba9f8a717761542d987f"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/07_bundle_pdf.py",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/07_bundle_pdf.py",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "00b797c03991055556f6e692553bfd7ea477a12b0dc68452602bea43e822f39b",
+    "source_md5": "d4dc8e96689cebdafeb308954ff231a7",
+    "original_utf8_text_sha256": "00b797c03991055556f6e692553bfd7ea477a12b0dc68452602bea43e822f39b",
+    "public_sha256": "00b797c03991055556f6e692553bfd7ea477a12b0dc68452602bea43e822f39b"
+  },
+  {
+    "path": "source/final_panel_functional_analysis_2026-12-10/scripts/run_analysis.py",
+    "target": "final_panel_functional_analysis_2026-12-10/scripts/run_analysis.py",
+    "role": "final ten-panel functional analysis",
+    "source_sha256": "5c91a268003a9f07ad5b3f82ccf20fe7ed225a37e220c1767ad72733a72db2d1",
+    "source_md5": "1d1d0f3fa66d41095b5992a708a74ec3",
+    "original_utf8_text_sha256": "5c91a268003a9f07ad5b3f82ccf20fe7ed225a37e220c1767ad72733a72db2d1",
+    "public_sha256": "5c91a268003a9f07ad5b3f82ccf20fe7ed225a37e220c1767ad72733a72db2d1"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure1_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure1_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "dcc948556b1ffcab03f98de66d53d116cea43b0b59e1cfe6d62e7e35b422cce7",
+    "source_md5": "b44bf27404b15dcdf5d610d1e3527fa7",
+    "original_utf8_text_sha256": "dcc948556b1ffcab03f98de66d53d116cea43b0b59e1cfe6d62e7e35b422cce7",
+    "public_sha256": "f80f83c41d0dd0607250c67d96dc94750a620164909d417ee074a959b2231282"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure2_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure2_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "1cc77ff9849cb1ddcb55a5f6856b6ff25e35f5cf9ae02835f95c31d47074a190",
+    "source_md5": "32caf2bfd59b3a3f9d5f277a2539ffe4",
+    "original_utf8_text_sha256": "1cc77ff9849cb1ddcb55a5f6856b6ff25e35f5cf9ae02835f95c31d47074a190",
+    "public_sha256": "1cc77ff9849cb1ddcb55a5f6856b6ff25e35f5cf9ae02835f95c31d47074a190"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure3_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure3_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "2892d5438dce468d3920a3c3fcd175e9935ade830460ee64fc95c6815959febb",
+    "source_md5": "eecc8ff7e09a88c0e981a6d5d480a259",
+    "original_utf8_text_sha256": "2892d5438dce468d3920a3c3fcd175e9935ade830460ee64fc95c6815959febb",
+    "public_sha256": "fc8212a46de6948ebcdb0fa4df2461f735e17478107a32f34f7a08f02f3e6fa8"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure4_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure4_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "26cc00af2442bece70ccdd66870831a625ae9c21ad6a41749d50df67fb2651d3",
+    "source_md5": "9ed465065198cbe5181cd78a7b5ff162",
+    "original_utf8_text_sha256": "26cc00af2442bece70ccdd66870831a625ae9c21ad6a41749d50df67fb2651d3",
+    "public_sha256": "f714e21a9035f98d666dbf05d15ad95faaf00c0cf6b990f07d67ef983bd4c81b"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure5_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure5_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "d085e8b2561089813e379690618bba299e9e2519ad7ed1a728f92222db7fb4d3",
+    "source_md5": "960ede257f9ab05382f245935eb15ee0",
+    "original_utf8_text_sha256": "d085e8b2561089813e379690618bba299e9e2519ad7ed1a728f92222db7fb4d3",
+    "public_sha256": "a218cda39fae24ff5fedc59a29296ef354b9a685b9f4cf162aefbde8730f7bb4"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure6_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure6_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "e5c7d7a92f4f5434d653d74e1018f777a1e2ae3999281717c65accc119a23e28",
+    "source_md5": "89aa28bb0dcfdc499b9ec6b6c2cf1e00",
+    "original_utf8_text_sha256": "e5c7d7a92f4f5434d653d74e1018f777a1e2ae3999281717c65accc119a23e28",
+    "public_sha256": "a689aab16e79916c2a515b5dac9119968152956c0d51bd5385a213190ae84ffc"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure7_final.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Figure7_final.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "56dae64371da3a465b7b05b18aed636a7ca170304a4b73ca132ad6e70b7c33df",
+    "source_md5": "cb423ae972f1519aad0a58a21a1a8cdd",
+    "original_utf8_text_sha256": "56dae64371da3a465b7b05b18aed636a7ca170304a4b73ca132ad6e70b7c33df",
+    "public_sha256": "b4f247a8e33d92434db170baf476aa4e6c2939da7c079c850147b1e8b34181cc"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Supplementary_results.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/Supplementary_results.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "a02c0f5b79d35ad18e44be38460c44d066383257af2bd8c0fcf0ec07099ab4dd",
+    "source_md5": "bd8bc702d8ec396b67f15703d483d0f4",
+    "original_utf8_text_sha256": "a02c0f5b79d35ad18e44be38460c44d066383257af2bd8c0fcf0ec07099ab4dd",
+    "public_sha256": "a02c0f5b79d35ad18e44be38460c44d066383257af2bd8c0fcf0ec07099ab4dd"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/document_final_gene_functions.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/document_final_gene_functions.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "8a764afd17e7f7342e52a95794d406ee628d4ecded27b4f59a0a0590debab6bf",
+    "source_md5": "4f14f6494ddcb6d4e71ed8302d3cd560",
+    "original_utf8_text_sha256": "8a764afd17e7f7342e52a95794d406ee628d4ecded27b4f59a0a0590debab6bf",
+    "public_sha256": "8a764afd17e7f7342e52a95794d406ee628d4ecded27b4f59a0a0590debab6bf"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure4_repaired_results.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure4_repaired_results.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "33b4f16eb1c149c464802948930dc25481973829ea1ec60dfcba412504de3729",
+    "source_md5": "d10b2afe5151f4dd1f4b5e063e867755",
+    "original_utf8_text_sha256": "33b4f16eb1c149c464802948930dc25481973829ea1ec60dfcba412504de3729",
+    "public_sha256": "33b4f16eb1c149c464802948930dc25481973829ea1ec60dfcba412504de3729"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure5_adapter.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure5_adapter.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "9d08c38277b0a1bafa5b79846624425de51d32920a0a0df62a1e77520f0bfff4",
+    "source_md5": "c5f23fdbc18de3d39ef781c28962381c",
+    "original_utf8_text_sha256": "9d08c38277b0a1bafa5b79846624425de51d32920a0a0df62a1e77520f0bfff4",
+    "public_sha256": "93c76d73c9356fac2b3ddc6ea829b9a026ed99e1f81cdfd7126afbe26b6c4c9e"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure6_current_gene_overlap.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure6_current_gene_overlap.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "e8ae3ba738c804311eb1a9de5b32bd6d274bd2dc27a11824f7b4f40c477bdc1e",
+    "source_md5": "600df7128ebcda12dfedd418d7b7b6f3",
+    "original_utf8_text_sha256": "e8ae3ba738c804311eb1a9de5b32bd6d274bd2dc27a11824f7b4f40c477bdc1e",
+    "public_sha256": "e8ae3ba738c804311eb1a9de5b32bd6d274bd2dc27a11824f7b4f40c477bdc1e"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure6_current_gene_selection.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure6_current_gene_selection.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "1173f7c70fc45bd8e43832a670f384b4969a4ef0c88d42a9b70ba9988fde9755",
+    "source_md5": "e8e785ab0acaebf5fb1c59ca673444f4",
+    "original_utf8_text_sha256": "1173f7c70fc45bd8e43832a670f384b4969a4ef0c88d42a9b70ba9988fde9755",
+    "public_sha256": "1173f7c70fc45bd8e43832a670f384b4969a4ef0c88d42a9b70ba9988fde9755"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure_config.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/figure_config.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "2f2053cd8c85220322e3c8022f5c82a8f7f0c16f0a481ce9625f22c2aa36a949",
+    "source_md5": "54fad6d4d6aae2c413cd459b1e62005d",
+    "original_utf8_text_sha256": "2f2053cd8c85220322e3c8022f5c82a8f7f0c16f0a481ce9625f22c2aa36a949",
+    "public_sha256": "2f2053cd8c85220322e3c8022f5c82a8f7f0c16f0a481ce9625f22c2aa36a949"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/prepare_repaired_plot_tables.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/prepare_repaired_plot_tables.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "676ecaa1c153c2f26aa42f2444cfea5fdabf96f5f633d8fd2ca2921d7e30a56f",
+    "source_md5": "f0e4bd6c75b0135471770563051eb9c3",
+    "original_utf8_text_sha256": "676ecaa1c153c2f26aa42f2444cfea5fdabf96f5f633d8fd2ca2921d7e30a56f",
+    "public_sha256": "d15606f88e6c84cc590fa3f390feb80d583b8292c323791f903edada2c650212"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/recover_repaired_discovery.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/recover_repaired_discovery.R",
+    "role": "final main/supplementary figure source",
+    "source_sha256": "da3e18bd57c7d34ede204e267846e84186b9e9bcbdf5a02d60664950a24726f3",
+    "source_md5": "560265a2088c80a819bda7e28dce5e7f",
+    "original_utf8_text_sha256": "da3e18bd57c7d34ede204e267846e84186b9e9bcbdf5a02d60664950a24726f3",
+    "public_sha256": "ab3c8bceb500c210048fc3cd4a2ac0a2452fda0173c211d3448f07843992d360"
+  },
+  {
+    "path": "source/manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/run_all_figures.R",
+    "target": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/run_all_figures.R",
+    "role": "main figures and S1-S5 export",
+    "source_sha256": "f1112b1dbf8a0f8a8204020520ff911dbd942c47f52b6aadaa56cdbfd9e9a2d1",
+    "source_md5": "a81971e496c08a6822137a084302068d",
+    "original_utf8_text_sha256": "f1112b1dbf8a0f8a8204020520ff911dbd942c47f52b6aadaa56cdbfd9e9a2d1",
+    "public_sha256": "f1112b1dbf8a0f8a8204020520ff911dbd942c47f52b6aadaa56cdbfd9e9a2d1"
+  },
+  {
+    "path": "source/outputs/sex_manuscript_supplement/S6_build/extract_network.R",
+    "target": "outputs/sex_manuscript_supplement/S6_build/extract_network.R",
+    "role": "supplementary S6 table assembly",
+    "source_sha256": "ec3d024b87428e3bb239d4e69313aba26089154ac8578cf4f5062d4a2a4084b2",
+    "source_md5": "602beccfc497cfaa2bb5cbf22ebbf789",
+    "original_utf8_text_sha256": "ec3d024b87428e3bb239d4e69313aba26089154ac8578cf4f5062d4a2a4084b2",
+    "public_sha256": "ec3d024b87428e3bb239d4e69313aba26089154ac8578cf4f5062d4a2a4084b2"
+  },
+  {
+    "path": "source/outputs/sex_manuscript_supplement/S6_build/prepare_data.py",
+    "target": "outputs/sex_manuscript_supplement/S6_build/prepare_data.py",
+    "role": "supplementary S6 table assembly",
+    "source_sha256": "14fb389415b619c45efbf28b3411807bc0d4acc62e0a5341caf3719bb4970957",
+    "source_md5": "79931c34e05a9a5ac316894a14b1d03d",
+    "original_utf8_text_sha256": "14fb389415b619c45efbf28b3411807bc0d4acc62e0a5341caf3719bb4970957",
+    "public_sha256": "14fb389415b619c45efbf28b3411807bc0d4acc62e0a5341caf3719bb4970957"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/execution/juvenile_simple.R",
+    "target": "study_consolidated_2026-11-20/execution/juvenile_simple.R",
+    "role": "consolidated execution",
+    "source_sha256": "4c409d6c892b63f37dd0c2a54144915351e8b2d803e480ffefeb9fb633f9b7ed",
+    "source_md5": "bc1f436ec98d50a01116f568d7f2c27d",
+    "original_utf8_text_sha256": "4c409d6c892b63f37dd0c2a54144915351e8b2d803e480ffefeb9fb633f9b7ed",
+    "public_sha256": "83e2b5cffa29b6024501c52cd0af7ef6c5d3e0d64b939ea6b9213d9c94d20425"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/execution/local_plan.R",
+    "target": "study_consolidated_2026-11-20/execution/local_plan.R",
+    "role": "consolidated execution",
+    "source_sha256": "2679da0978411ce3fe6cf548aa219395db501b0cc5a26157854255888c7d796b",
+    "source_md5": "a0d6918f8ff9cb06f1e6f7676ab88b1c",
+    "original_utf8_text_sha256": "2679da0978411ce3fe6cf548aa219395db501b0cc5a26157854255888c7d796b",
+    "public_sha256": "996e4e39137a2c31fb26aabb19cfda61871b5b50072d2efeec80fc38230ec0e6"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/execution/panel_report.R",
+    "target": "study_consolidated_2026-11-20/execution/panel_report.R",
+    "role": "consolidated execution",
+    "source_sha256": "2ec8f375a8f88ae2f7821cf0685fbcbac289cede0f91371e6f24f2c791102d03",
+    "source_md5": "86b7225a8d52183b8efac6977bb6b987",
+    "original_utf8_text_sha256": "2ec8f375a8f88ae2f7821cf0685fbcbac289cede0f91371e6f24f2c791102d03",
+    "public_sha256": "2ec8f375a8f88ae2f7821cf0685fbcbac289cede0f91371e6f24f2c791102d03"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/execution/run_local.R",
+    "target": "study_consolidated_2026-11-20/execution/run_local.R",
+    "role": "consolidated execution",
+    "source_sha256": "11cd1070914bf80fdb86a4649e6776ed76183ebc1ee2f416f678d2928382bd4f",
+    "source_md5": "552eef66248d191cef96a58b53bb5f4d",
+    "original_utf8_text_sha256": "11cd1070914bf80fdb86a4649e6776ed76183ebc1ee2f416f678d2928382bd4f",
+    "public_sha256": "ee95e63901680d5388811b9b370a59baa238aac0d2096f570c2d24677090e082"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_01_global_QC_PCA_PERMANOVA.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_01_global_QC_PCA_PERMANOVA.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "69de21c1ee5926b9e9bac707ed41bf391c102c7b9100669dbc1fbdb4be04d3e1",
+    "source_md5": "3fdf16e9bd108d8f5c3e484169941d99",
+    "original_utf8_text_sha256": "69de21c1ee5926b9e9bac707ed41bf391c102c7b9100669dbc1fbdb4be04d3e1",
+    "public_sha256": "466254ade2e3469fb409298884bf7d6b85242c4323a68b8a6536b5ac6320aaf4"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_02_DESeq2_sex_contrast.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_02_DESeq2_sex_contrast.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "68a372a595d3ba8863150ff226068183fd13018faeda85aee8beb3ef02db6158",
+    "source_md5": "a4062835d872a8e7d4325749b903c8ab",
+    "original_utf8_text_sha256": "68a372a595d3ba8863150ff226068183fd13018faeda85aee8beb3ef02db6158",
+    "public_sha256": "c55d56aa0873e122ac29812ff7bff8ee8a6ab634a1184be7386f5d5139a9e591"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_03_sPLSDA_sex_axis_ANIMAL_031_TOKEN_projection.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_03_sPLSDA_sex_axis_ANIMAL_031_TOKEN_projection.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "dc625c12bad285b0fcce6a807ced91da1d18ef1d0319867f471fe3e7cabceca4",
+    "source_md5": "c07e6b83ce1f78b0ee5945ffa5325381",
+    "original_utf8_text_sha256": "dc625c12bad285b0fcce6a807ced91da1d18ef1d0319867f471fe3e7cabceca4",
+    "public_sha256": "3cfe15c175a184b0256dda9bc9d99bb2b2f4335e9fe93489cf27f0e2dd1b09a7"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_04_WGCNA_sex_axis_modules_ALLGENES.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_04_WGCNA_sex_axis_modules_ALLGENES.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "eb87b00eebc7f1388f623165f5bc907fd4fcd8631fd127710337bb85d83fcdcf",
+    "source_md5": "e6ab06fafa5cfff1557dca5353d13528",
+    "original_utf8_text_sha256": "eb87b00eebc7f1388f623165f5bc907fd4fcd8631fd127710337bb85d83fcdcf",
+    "public_sha256": "1254d416387a12e12345c4f07d21e3d9ad8dbc66d0e4ddde586283109f71e84d"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_05_ssGSEA_category_context.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_05_ssGSEA_category_context.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "e18d621878972a3abf7fc02fc6e61f589d94189e5c916b8b2ee310d2d13ac70c",
+    "source_md5": "7eff2209d8fd98a9b3990add44bdf787",
+    "original_utf8_text_sha256": "e18d621878972a3abf7fc02fc6e61f589d94189e5c916b8b2ee310d2d13ac70c",
+    "public_sha256": "7ec79a65b22daebd0e3efeece59fe9a337ab158d213b5f10eb1fa987b763de6e"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_06_nested_ML_sex_panel.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_DESeq2_T2/T2_06_nested_ML_sex_panel.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "1e4332a142106c368487dc69e1d0532f5a7b7f78955ec1643b6e66c7885ae8df",
+    "source_md5": "0fde24413093854b57b1f20130edd6dd",
+    "original_utf8_text_sha256": "1e4332a142106c368487dc69e1d0532f5a7b7f78955ec1643b6e66c7885ae8df",
+    "public_sha256": "8d8adcbefdc4039f309e682bedb55a4986063773dde821d2a57bd4ee79f0f65d"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_02_sPLSDA_without_ZP1.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_02_sPLSDA_without_ZP1.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "c29849bf4a7cc7566f3fed2f3911e02ab8bd958a88c3df065bfd2bd9d7a5b12a",
+    "source_md5": "7fbf384e0d01409565523e8697cbd572",
+    "original_utf8_text_sha256": "c29849bf4a7cc7566f3fed2f3911e02ab8bd958a88c3df065bfd2bd9d7a5b12a",
+    "public_sha256": "b5402267d838b626c5cd6fe5f83925da134f1575934755322609478275e5c4b8"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_03_WGCNA_mapping_without_ZP1.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_03_WGCNA_mapping_without_ZP1.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "037079c643b04889844e710c341d95a11fcbd681bf1796d11bac46430d9d9fd6",
+    "source_md5": "23b499beb4fa3822cdef4d8900996321",
+    "original_utf8_text_sha256": "037079c643b04889844e710c341d95a11fcbd681bf1796d11bac46430d9d9fd6",
+    "public_sha256": "9035bda5ce76a3b6b6e637d0ad04b739a3e3c021cdee43bcaaf8c9a6b51a130f"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_04_ssGSEA_category_context_without_ZP1.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_04_ssGSEA_category_context_without_ZP1.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "6264e57e3744f26a57092a4cbf9db4c34f3fb90b7535a1a5ffa2ac7c94ac7f91",
+    "source_md5": "bd8a1da6c926dda5e6f7d5f6b17857ea",
+    "original_utf8_text_sha256": "6264e57e3744f26a57092a4cbf9db4c34f3fb90b7535a1a5ffa2ac7c94ac7f91",
+    "public_sha256": "5c3e71b95145140b78c6ac4e03769e2e4c3d82dc62950a982ee5705c49448a3a"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_05_nested_ML_sex_panel_without_ZP1.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Paper1_Trial3/T3_05_nested_ML_sex_panel_without_ZP1.R",
+    "role": "descriptive analysis or function provider; legacy model main is not final evaluation",
+    "source_sha256": "08dd6fefc512fe781c28124c3a5260b5d2e1002fac54ae45dd675efc891f25a3",
+    "source_md5": "8b00bcfe3891e72f0cfd19a95fb8bd15",
+    "original_utf8_text_sha256": "08dd6fefc512fe781c28124c3a5260b5d2e1002fac54ae45dd675efc891f25a3",
+    "public_sha256": "94bb5d218af31b95f48272d5742dc04b3e9cbcb62549667e0bce03ce7ec87259"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/adult24_engine.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "5d9551025f53c06a98d6ac132fbe50461f964222735b52a0ff642337b41a6478",
+    "source_md5": "aa06e57498ca595c9ea3c7d794a69360",
+    "original_utf8_text_sha256": "5d9551025f53c06a98d6ac132fbe50461f964222735b52a0ff642337b41a6478",
+    "public_sha256": "f43c6568352fd3f463cb7de39204ef68b6d9ca5669b671b61e03e7a0fc8095bf"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "cf1ab02e33bf5ca5c698eb64fd96082752e08022327da67021db74f4d47efaa1",
+    "source_md5": "35076a50f42358c0486e56470dc5a813",
+    "original_utf8_text_sha256": "cf1ab02e33bf5ca5c698eb64fd96082752e08022327da67021db74f4d47efaa1",
+    "public_sha256": "3034058b013663962728946493bb9223f466212f9c4c9b39307afc10d83993b2"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/controlled_engine.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "1dfb28fbee78e4511056056a2588b5732194c34c6491f6ab5b9a90c3bb4153b7",
+    "source_md5": "a5c41fe96b31c5d458c068cf5b5e9bdb",
+    "original_utf8_text_sha256": "1dfb28fbee78e4511056056a2588b5732194c34c6491f6ab5b9a90c3bb4153b7",
+    "public_sha256": "1dfb28fbee78e4511056056a2588b5732194c34c6491f6ab5b9a90c3bb4153b7"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/final48_engine.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "90eb44e7adf194d1a166033495c37e3788482af6f7ca58edeabf7dd664f58962",
+    "source_md5": "58b26fe15b77ba216d0c7c279ec61a70",
+    "original_utf8_text_sha256": "90eb44e7adf194d1a166033495c37e3788482af6f7ca58edeabf7dd664f58962",
+    "public_sha256": "74e5169adbe225378e2f1fc01570dd3e47651c01495599716513de6225fb9937"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "56135b200d22b37e3234cf4b874de99dc21f39a210a08d138773eae58d034a4f",
+    "source_md5": "a053118c031c4b42d3863bfdb8754cd2",
+    "original_utf8_text_sha256": "56135b200d22b37e3234cf4b874de99dc21f39a210a08d138773eae58d034a4f",
+    "public_sha256": "e42b9920cff7e7b6bcfe9c6961ea6c24230f8e997b757fee996259ac4f3c878e"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/diagnostics.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "9ce73a546b6ed46ee60a4d13cf3ef54669e648e1c5e178ce7c5e92a18c563825",
+    "source_md5": "66a90eb9ceed9540f31851eecdf5102a",
+    "original_utf8_text_sha256": "9ce73a546b6ed46ee60a4d13cf3ef54669e648e1c5e178ce7c5e92a18c563825",
+    "public_sha256": "c37c923bb09ca66a4a282e083f3351b46050385fef3bbc79d88ad85803e9744f"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/engine.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "b01a6afd2b4fe8f7f80d07fc2648bdf9cd77560ab941c13d6185c6ce70b42c5d",
+    "source_md5": "beadc34bf8b3b1960325284d32015280",
+    "original_utf8_text_sha256": "b01a6afd2b4fe8f7f80d07fc2648bdf9cd77560ab941c13d6185c6ce70b42c5d",
+    "public_sha256": "b01a6afd2b4fe8f7f80d07fc2648bdf9cd77560ab941c13d6185c6ce70b42c5d"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/native_select.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "1c2671ad572d7f3b1ad35cc1cb437230a53cec1b21748949c78953b94faa9a0c",
+    "source_md5": "fc67d5b9d4e6fed58300e4f5b95e5fd7",
+    "original_utf8_text_sha256": "1c2671ad572d7f3b1ad35cc1cb437230a53cec1b21748949c78953b94faa9a0c",
+    "public_sha256": "1c2671ad572d7f3b1ad35cc1cb437230a53cec1b21748949c78953b94faa9a0c"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "6f818caf607f9e9627730135aca68bf99e824742f930de2185d24bfa896d03d3",
+    "source_md5": "016655b032304dc8c323636d7fa5fda6",
+    "original_utf8_text_sha256": "6f818caf607f9e9627730135aca68bf99e824742f930de2185d24bfa896d03d3",
+    "public_sha256": "9097fa27c50aee34dabfc49fd40c1e7e554ff6889f67cbc16f8252aef12ff02a"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/mature37_engine.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "4ad85734e8499aed1b02786423527fdfb4aabf503b864ae72b2e4c8118afd96c",
+    "source_md5": "c952801fe3c5071bf148007621e669a1",
+    "original_utf8_text_sha256": "4ad85734e8499aed1b02786423527fdfb4aabf503b864ae72b2e4c8118afd96c",
+    "public_sha256": "04aa8e28306b15913c1e0430ea2ccb78642d0770266b2db13e20ddcf034239e5"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "439ca3124558fc43616e67a4fe1b6cc14d08d698b4e5b047fea922bb64e40ff5",
+    "source_md5": "48c5c2b7a57fabf74fdd9642a45c1e0e",
+    "original_utf8_text_sha256": "439ca3124558fc43616e67a4fe1b6cc14d08d698b4e5b047fea922bb64e40ff5",
+    "public_sha256": "61bb46642c6955877741f3b015ebeae7836e8e869152753ad6fcb3b10d1dc2c0"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/zp1_juvenile_check.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "9ca4c79a492301ad729d1cf6df48c993bd79ff00028142279330fac731da3fed",
+    "source_md5": "46fd93c74448a7a0194eadc07a31e83e",
+    "original_utf8_text_sha256": "9ca4c79a492301ad729d1cf6df48c993bd79ff00028142279330fac731da3fed",
+    "public_sha256": "9ca4c79a492301ad729d1cf6df48c993bd79ff00028142279330fac731da3fed"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/checkpoint_jobs.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "ea61f25f96979bd48d8f854049fecfcecb9073edd3e85a4a7edc993dbb12f9ca",
+    "source_md5": "61584a0f6fcef80e33036e8352f3b31c",
+    "original_utf8_text_sha256": "ea61f25f96979bd48d8f854049fecfcecb9073edd3e85a4a7edc993dbb12f9ca",
+    "public_sha256": "ea61f25f96979bd48d8f854049fecfcecb9073edd3e85a4a7edc993dbb12f9ca"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/innermost_jobs.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "cec72627f8efafa01ebc4495f6e80fb9b02e71cd7cbe7efcb93893e4e4706aa8",
+    "source_md5": "933a2148d54aa86e020ab8df712036f4",
+    "original_utf8_text_sha256": "cec72627f8efafa01ebc4495f6e80fb9b02e71cd7cbe7efcb93893e4e4706aa8",
+    "public_sha256": "3fd10d8fe6614d91350bfc3437cd8ccb314898517f151ead00d6e738e8bccee4"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/pathway_jobs.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "66c779a0e36ae88ddd167ab3f2452ae683d6329fea25baa020f6ff5ce33ec192",
+    "source_md5": "83e18d373263efd2f7e61e10604e3ebe",
+    "original_utf8_text_sha256": "66c779a0e36ae88ddd167ab3f2452ae683d6329fea25baa020f6ff5ce33ec192",
+    "public_sha256": "66c779a0e36ae88ddd167ab3f2452ae683d6329fea25baa020f6ff5ce33ec192"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/progress.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "ff5150a017fb6b5a6a81b2f5da650ae07bad07b2e0e44b1c1e957e075f83aa09",
+    "source_md5": "6b07179cc5041e32ab96eb438fc4e617",
+    "original_utf8_text_sha256": "ff5150a017fb6b5a6a81b2f5da650ae07bad07b2e0e44b1c1e957e075f83aa09",
+    "public_sha256": "ff5150a017fb6b5a6a81b2f5da650ae07bad07b2e0e44b1c1e957e075f83aa09"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/recover_pathways.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "74308cfddd18a71eba98c6095684962046e8a4663c7b1715ed31902354f1a68d",
+    "source_md5": "fea57fb5f3b13672f8a8c8e13c5dd402",
+    "original_utf8_text_sha256": "74308cfddd18a71eba98c6095684962046e8a4663c7b1715ed31902354f1a68d",
+    "public_sha256": "74308cfddd18a71eba98c6095684962046e8a4663c7b1715ed31902354f1a68d"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_model_interface.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "f4664221986d6c7fe368c68c3095d56bfeba6fb4a6ccd5565468a9cd0e78aa4b",
+    "source_md5": "f02f7d3584500b3fd277942b6d1abb8f",
+    "original_utf8_text_sha256": "f4664221986d6c7fe368c68c3095d56bfeba6fb4a6ccd5565468a9cd0e78aa4b",
+    "public_sha256": "f4664221986d6c7fe368c68c3095d56bfeba6fb4a6ccd5565468a9cd0e78aa4b"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/strict_tuning.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "5500251fd357f527f7aa22fec0e192a10021a41e5c589184ade1a582348b2779",
+    "source_md5": "0c843da76ac768fbe0b122c5abf735e0",
+    "original_utf8_text_sha256": "5500251fd357f527f7aa22fec0e192a10021a41e5c589184ade1a582348b2779",
+    "public_sha256": "e051ceb4f62fb9b632528551e86b32583cfa034db1f660fbbc5344fb14ac9608"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/remaining_repairs/tuning_jobs.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "51eac62daf486603894d5dfe14836a8cbfca62e764343e761939e053b8f91361",
+    "source_md5": "61c60d6b552be0dfe919ebe5b518151d",
+    "original_utf8_text_sha256": "51eac62daf486603894d5dfe14836a8cbfca62e764343e761939e053b8f91361",
+    "public_sha256": "51eac62daf486603894d5dfe14836a8cbfca62e764343e761939e053b8f91361"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/reviewer_engine.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "eaacf2276572d5341f7cd5b720539e3d2e4814954e1a15e95e1c921d09d861ad",
+    "source_md5": "26b2b1951bc4dd6b1105a5e6bf04f2a8",
+    "original_utf8_text_sha256": "eaacf2276572d5341f7cd5b720539e3d2e4814954e1a15e95e1c921d09d861ad",
+    "public_sha256": "eaacf2276572d5341f7cd5b720539e3d2e4814954e1a15e95e1c921d09d861ad"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+    "role": "approved model controller/helper",
+    "source_sha256": "c411604cd641902dbae6a972ce5b6d2a2450eec8bb3c7e1ba2e61dad6699efde",
+    "source_md5": "6145662c32d1e7b5dff8878397446121",
+    "original_utf8_text_sha256": "c411604cd641902dbae6a972ce5b6d2a2450eec8bb3c7e1ba2e61dad6699efde",
+    "public_sha256": "3df72b96ae6dba444d3ba23b6bd22ba98088f5a63704c5553a0e0fded8d83a00"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage2_tuning.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "e854e91dbd71e2eb62efceab2ff0f2876cc9a965d9780d09f19f14edc8511c56",
+    "source_md5": "c60f4bd6f0aa750fdea106b5309c2f25",
+    "original_utf8_text_sha256": "e854e91dbd71e2eb62efceab2ff0f2876cc9a965d9780d09f19f14edc8511c56",
+    "public_sha256": "d7415b766c7f2954a42dc9958d4ce6590d6c3208052cc1ff23079426ffdd3c79"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage3_inner.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "33e7d4b38a664f40d8b2b20d2a8c1d9a51e29080261e44caf400f00f803e5015",
+    "source_md5": "261c5d556511ad645638e41058e376c3",
+    "original_utf8_text_sha256": "33e7d4b38a664f40d8b2b20d2a8c1d9a51e29080261e44caf400f00f803e5015",
+    "public_sha256": "c5a04ccd42b035e56319be3527ecd8284da0281af2b8ee7463fa24d7a27dcc16"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_guarded_rlog.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "d0a4de215951a9f068ede0316948eede7f1dc7d62142aef017ea0430dec11cdb",
+    "source_md5": "676dc24a91f56b665c4b92dcc2f368b9",
+    "original_utf8_text_sha256": "d0a4de215951a9f068ede0316948eede7f1dc7d62142aef017ea0430dec11cdb",
+    "public_sha256": "d0a4de215951a9f068ede0316948eede7f1dc7d62142aef017ea0430dec11cdb"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_model_interface.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "a6eae1ddf15bafe798ca96a1fe473aff903f0c153ee0642c2a2cc17b837611a0",
+    "source_md5": "bf91e5dbaae9472842576cfcba4aa552",
+    "original_utf8_text_sha256": "a6eae1ddf15bafe798ca96a1fe473aff903f0c153ee0642c2a2cc17b837611a0",
+    "public_sha256": "a6eae1ddf15bafe798ca96a1fe473aff903f0c153ee0642c2a2cc17b837611a0"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_preprocessing.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "9e859c28e7fc61c1702617ab9b9fe0f7cea94e930a1914fa4a579335f6f042f8",
+    "source_md5": "38d15aaf23b8953fd651716e6761b01b",
+    "original_utf8_text_sha256": "9e859c28e7fc61c1702617ab9b9fe0f7cea94e930a1914fa4a579335f6f042f8",
+    "public_sha256": "ccfb35beccff6805c9e7adbb545c1951a6ea2dbcdc7aa8f286a109924a90e7ca"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage4_reference_cache.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "1ff55cd89ec7121b438541bf3d44dda5ad2072777c7f373ae937965f0135d38a",
+    "source_md5": "848f9da1ba62e5faaefa99e2a870c323",
+    "original_utf8_text_sha256": "1ff55cd89ec7121b438541bf3d44dda5ad2072777c7f373ae937965f0135d38a",
+    "public_sha256": "8960ae93978d2c40854e3bfc2aa24c96b24e845c7a30a42fdbb30772dad217e0"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/stage5_network.R",
+    "role": "integrated-model dependency",
+    "source_sha256": "9e3566a33b7c31a1ec4d8ed516638b167d34b7cc4cfc64d9a92a7bacc24d50d4",
+    "source_md5": "274d8877aed4ccc0a9e53fe3898b22d5",
+    "original_utf8_text_sha256": "9e3566a33b7c31a1ec4d8ed516638b167d34b7cc4cfc64d9a92a7bacc24d50d4",
+    "public_sha256": "763a59e10bbd90a1791a869bf59434d4e9752e939cefa915a8f790a44d8a4f01"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/stability/power_check.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/stability/power_check.R",
+    "role": "auxiliary stability analysis",
+    "source_sha256": "28853259c68d64e83c999f2e13b9caa3a237cbbec9edcc3870a9476fba0180df",
+    "source_md5": "c220ce89f53c402d6908d42a7a61c4c9",
+    "original_utf8_text_sha256": "28853259c68d64e83c999f2e13b9caa3a237cbbec9edcc3870a9476fba0180df",
+    "public_sha256": "05696e536690f0b589172fff50bd34bee8b81b2dbdb3440aa636fff9af5d9bc4"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/stability/stability_selection.R",
+    "target": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/stability/stability_selection.R",
+    "role": "auxiliary stability analysis",
+    "source_sha256": "e0156032d3ff2735802ca6773adc2f9b4e7082195b48848a555b601ac604e00c",
+    "source_md5": "013ccc9c8ffeb4a4c22ca3812a909a6a",
+    "original_utf8_text_sha256": "e0156032d3ff2735802ca6773adc2f9b4e7082195b48848a555b601ac604e00c",
+    "public_sha256": "a1b1d5bc7c6ce7f210be71bf26e749c926bb1dfa4214615569d27e055c512506"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/audit_checkpoint_effects.R",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/audit_checkpoint_effects.R",
+    "role": "final numerical reporting",
+    "source_sha256": "8de63314348e1931e16ff7698617cddf13f82bb534a131ad30d19d8cd2b54ae7",
+    "source_md5": "7b6f465363b3cb28538c925af6ecb527",
+    "original_utf8_text_sha256": "8de63314348e1931e16ff7698617cddf13f82bb534a131ad30d19d8cd2b54ae7",
+    "public_sha256": "26f3ad691b49bd321f7dbe0644097863633effd0143c9739cf4f083509010cb9"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/finalize_reports.py",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/finalize_reports.py",
+    "role": "final numerical reporting",
+    "source_sha256": "6ae696198a4d21b68441152fe5aae8786224e2fc560c3ed441902ab42c06d0f8",
+    "source_md5": "f0e8130175abd1d49922df4063e64c5f",
+    "original_utf8_text_sha256": "6ae696198a4d21b68441152fe5aae8786224e2fc560c3ed441902ab42c06d0f8",
+    "public_sha256": "6ae696198a4d21b68441152fe5aae8786224e2fc560c3ed441902ab42c06d0f8"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/functional_enrichment.R",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/functional_enrichment.R",
+    "role": "final numerical reporting",
+    "source_sha256": "0ebf0484ad6ba9240d00397a2fd0db77c83a2263ef5326e9d1040e2243ffcb09",
+    "source_md5": "1a09b3544ef027d65ffd6529f97a6f94",
+    "original_utf8_text_sha256": "0ebf0484ad6ba9240d00397a2fd0db77c83a2263ef5326e9d1040e2243ffcb09",
+    "public_sha256": "0ebf0484ad6ba9240d00397a2fd0db77c83a2263ef5326e9d1040e2243ffcb09"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/refresh_secondary_tables.R",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/refresh_secondary_tables.R",
+    "role": "final numerical reporting",
+    "source_sha256": "3d43435f15e1b9cafacf97eb66830cdc533aa97eea89d34d05dc75d180f381d9",
+    "source_md5": "5ae026991f8a0420117dc652fe924e8b",
+    "original_utf8_text_sha256": "3d43435f15e1b9cafacf97eb66830cdc533aa97eea89d34d05dc75d180f381d9",
+    "public_sha256": "3d43435f15e1b9cafacf97eb66830cdc533aa97eea89d34d05dc75d180f381d9"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/repair_reporting.py",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/repair_reporting.py",
+    "role": "final numerical reporting",
+    "source_sha256": "c23333d6bde3c0e9bf770305feb072350c7575e139faa8163113cda8749023c4",
+    "source_md5": "503dd66cb361ed20bbd8096e73b7f5a0",
+    "original_utf8_text_sha256": "c23333d6bde3c0e9bf770305feb072350c7575e139faa8163113cda8749023c4",
+    "public_sha256": "c23333d6bde3c0e9bf770305feb072350c7575e139faa8163113cda8749023c4"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/run_reporting_repair.py",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/run_reporting_repair.py",
+    "role": "final numerical reporting",
+    "source_sha256": "7c5998dfee0c225d6d819570958343722264fc8169d43814961ed62dfc5d06a5",
+    "source_md5": "28ba127acb5dc36df0292226957d4304",
+    "original_utf8_text_sha256": "7c5998dfee0c225d6d819570958343722264fc8169d43814961ed62dfc5d06a5",
+    "public_sha256": "7c5998dfee0c225d6d819570958343722264fc8169d43814961ed62dfc5d06a5"
+  },
+  {
+    "path": "source/study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/validate_reporting.py",
+    "target": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/validate_reporting.py",
+    "role": "final numerical reporting",
+    "source_sha256": "abbabd99b3202f6314d840d81a6aa231338007c89fe7b253ed5e582727aa0db8",
+    "source_md5": "10c5d107576040daa09ce8efe80363da",
+    "original_utf8_text_sha256": "abbabd99b3202f6314d840d81a6aa231338007c89fe7b253ed5e582727aa0db8",
+    "public_sha256": "abbabd99b3202f6314d840d81a6aa231338007c89fe7b253ed5e582727aa0db8"
+  }
+]

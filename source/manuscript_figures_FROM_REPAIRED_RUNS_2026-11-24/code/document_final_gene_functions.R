@@ -1,0 +1,21 @@
+# Offline annotation documentation for all final panels. No P/FDR filtering or model fitting.
+args <- grep("^--file=",commandArgs(FALSE),value=TRUE)
+script <- if(length(args))sub("^--file=","",args[1])else sys.frame(1)$ofile
+final_root <- dirname(dirname(normalizePath(script)))
+source(file.path(final_root,"code","figure_config.R"))
+suppressPackageStartupMessages({library(AnnotationDbi);library(org.Hs.eg.db);library(GO.db);library(dplyr)})
+a <- read_final("all_five_final_gene_panels.csv");genes <- sort(unique(a$Gene))
+identity <- AnnotationDbi::select(org.Hs.eg.db,keys=genes,keytype="SYMBOL",columns=c("ENTREZID","GENENAME"))
+go <- AnnotationDbi::select(org.Hs.eg.db,keys=genes,keytype="SYMBOL",columns=c("ENTREZID","GO","ONTOLOGY","EVIDENCE"))
+terms <- AnnotationDbi::select(GO.db,keys=unique(na.omit(go$GO)),keytype="GOID",columns="TERM")
+go <- left_join(go,terms,by=c("GO"="GOID"))
+write.csv(identity,file.path(final_root,"data","all_final_gene_identities.csv"),row.names=FALSE)
+write.csv(left_join(a,go,by=c("Gene"="SYMBOL"),relationship="many-to-many"),file.path(final_root,"data","all_final_panel_GO_annotations_no_FDR_filter.csv"),row.names=FALSE)
+# KEGG membership from the same saved local snapshot used in reporting; no online request.
+k <- readRDS(file.path(source_project,"study_consolidated_2026-11-20","reports","panels","KEGG_hsa_snapshot.rds"))
+tg <- k$term2gene;names(tg)<-c("TermID","ENTREZID");tg$ENTREZID<-as.character(tg$ENTREZID)
+tn <- k$term2name;names(tn)<-c("TermID","Description")
+kann <- identity |>left_join(tg,by="ENTREZID",relationship="many-to-many")|>left_join(tn,by="TermID")
+write.csv(left_join(a,kann,by=c("Gene"="SYMBOL"),relationship="many-to-many"),file.path(final_root,"data","all_final_panel_KEGG_annotations_no_FDR_filter.csv"),row.names=FALSE)
+capture.output(list(org.Hs.eg.db=packageVersion("org.Hs.eg.db"),GO.db=packageVersion("GO.db"),KEGG_snapshot_retrieved=k$retrieved,interpretation="Human-symbol proxy documentation, not verified crocodile orthology; direct GO records with evidence codes; no FDR filtering"),file=file.path(final_root,"data","final_function_annotation_provenance.txt"))
+message("Documented ",length(genes)," final-panel symbols; mapped ",length(unique(na.omit(identity$SYMBOL[!is.na(identity$ENTREZID)])))," symbols")

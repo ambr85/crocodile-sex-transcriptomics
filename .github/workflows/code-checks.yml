@@ -1,0 +1,15 @@
+name: Code-only checks
+on: [push, pull_request]
+jobs:
+  code-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -B tools/verify_repository.py
+      - run: python3 -B -m unittest discover -s tests -v
+      - uses: r-lib/actions/setup-r@v2
+      - name: Parse R source without study data
+        run: Rscript --vanilla -e 'f <- list.files("source",pattern="[.]R$",recursive=TRUE,full.names=TRUE); invisible(lapply(f,parse)); cat(length(f),"R sources parsed\n")'

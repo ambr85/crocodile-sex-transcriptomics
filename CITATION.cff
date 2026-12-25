@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and the versioned code release when available. No publication DOI is assigned in this preparation."
+type: software
+title: "Code for Sex-associated scute transcriptomic signatures in subadult and adult Morelet’s crocodiles"
+authors:
+  - family-names: Buenfil-Rojas
+    given-names: Asela Marisol
+    orcid: "https://orcid.org/0000-0003-0999-7428"
+  - family-names: Iida
+    given-names: Midori
+  - family-names: González-Jáuregui
+    given-names: Mauricio
+  - family-names: Alvarez-Legorreta
+    given-names: Teresa
+  - family-names: Kanerva
+    given-names: Mirella
+  - family-names: Barão-Nóbrega
+    given-names: José António L.
+  - family-names: Ochiai
+    given-names: Mari
+  - family-names: Iwata
+    given-names: Hisato
+license: MIT

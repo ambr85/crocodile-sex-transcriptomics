@@ -1,0 +1,55 @@
+REFERENCES FOR SUPPLEMENTARY FIGURE S7
+
+[1] Sexual Dimorphism in Differentiating Osteoclast Precursors Demonstrates Enhanced Inflammatory Pathway Activation in Female Cells.
+https://doi.org/10.1002/jbmr.4270
+
+[2] BBS7 is required for BBSome formation and its absence in mice results in Bardet-Biedl syndrome phenotypes and selective abnormalities in membrane protein trafficking.
+https://pubmed.ncbi.nlm.nih.gov/23572516/
+
+[3] Biallelic Mutations in CFAP43 and CFAP44 Cause Male Infertility with Multiple Morphological Abnormalities of the Sperm Flagella.
+https://pubmed.ncbi.nlm.nih.gov/28552195/
+
+[4] Sex-specific DNA methylation marks associated with sex-biased risk of recurrence in unprovoked venous thromboembolism.
+https://www.jthjournal.org/article/S1538-7836(25)00010-8/fulltext
+
+[5] Relative contributions of sex hormones, sex chromosomes, and gonads to sex differences in tissue gene regulation.
+https://genome.cshlp.org/content/early/2022/04/08/gr.275965.121.full.pdf
+
+[6] Sex specific associations in genome wide association analysis of renal cell carcinoma.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6777615/
+
+[7] Cohesin acetyltransferase Esco2 regulates SAC and kinetochore functions via maintaining H4K16 acetylation during mouse oocyte meiosis.
+https://pubmed.ncbi.nlm.nih.gov/28934466/
+
+[8] Meiotic sex chromosome cohesion and autosomal synapsis are supported by Esco2.
+https://pubmed.ncbi.nlm.nih.gov/32051254/
+
+[9] Primate retroelement exonization and sexually dimorphic IL13RA1 transcription tune type 2 immune responses.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7617988/
+
+[10] Insulin and IGF1 Receptors Are Essential for XX and XY Gonadal Differentiation and Adrenal Development in Mice.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3536656/
+
+[11] Sex differences in plasmacytoid dendritic cell levels of IRF5 drive higher IFN-alpha production in women.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4654231/
+
+[12] Sexual Dimorphism and Aging in the Human Hyppocampus: Identification, Validation, and Impact of Differentially Expressed Genes by Factorial Microarray and Network Analysis.
+https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2016.00229/full
+
+[13] Identification and Characterization of Dimorphic Expression of Sex-Related Genes in Rock Bream, a Fish With Multiple Sex Chromosomes.
+https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2021.791179/full
+
+[14] Deficiency of Toll-like receptor 2 is a driver of sex-related compositional and structural rearrangements of membrane lipids.
+https://www.nature.com/articles/s42004-025-01766-x
+
+[15] Widespread sex-biased gene expression reflects female-biased longevity in a species with environmental sex determination. PREPRINT (bioRxiv).
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12687789/
+
+[16] Human Protein Atlas, version 21: UBA5 single-cell-type expression and spermatid expression-cluster annotation. DATABASE RESOURCE.
+https://v21.proteinatlas.org/ENSG00000081307-UBA5/single+cell+type
+
+[17] Sex differences in symptom presentation and their impact on diagnostic accuracy in Werner syndrome.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11503585/
+
+[18] Molecular basis of egg coat cross-linking sheds light on ZP1-associated female infertility.
+https://doi.org/10.1038/s41467-019-10931-5

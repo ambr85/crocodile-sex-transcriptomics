@@ -1,0 +1,92 @@
+{
+  "all_age_cv": {
+    "script": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/full48_execution/run_full48.R",
+    "kind": "training",
+    "description": "Approved native-v2 all-age outer evaluation; six shards"
+  },
+  "final_all_age": {
+    "script": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/final48/run_final48.R",
+    "kind": "training",
+    "description": "Final all-age fit and independent projections"
+  },
+  "adult_models": {
+    "script": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/adult24/run_adult24.R",
+    "kind": "training",
+    "description": "Dedicated adult-only evaluation and final fits"
+  },
+  "mature_models": {
+    "script": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/mature37/run_mature37.R",
+    "kind": "training",
+    "description": "Dedicated subadult-adult evaluation and final fits"
+  },
+  "integrated_sensitivity": {
+    "script": "study_consolidated_2026-11-20/execution/run_local.R",
+    "kind": "training",
+    "description": "Covariate, pooled, captive-holdout and repeated-split analyses"
+  },
+  "juvenile_refits": {
+    "script": "study_consolidated_2026-11-20/execution/juvenile_simple.R",
+    "kind": "training",
+    "description": "Fixed adult-derived candidates refitted in juveniles"
+  },
+  "baselines": {
+    "script": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/controlled_repair/reviewer/run_reviewer.R",
+    "kind": "training",
+    "description": "All-expression/size baselines and separate ZP1-only procedure"
+  },
+  "stability": {
+    "script": "study_consolidated_2026-11-20/project/SexBaseline_Science_Review_Fork/stability/stability_selection.R",
+    "kind": "auxiliary training",
+    "description": "Within-site permutation stability"
+  },
+  "functional": {
+    "script": "final_panel_functional_analysis_2026-12-10/scripts/run_analysis.py",
+    "kind": "saved fits plus descriptive calculations",
+    "description": "Final ten-panel annotation, enrichment and map selection"
+  },
+  "reporting": {
+    "script": "study_consolidated_2026-11-20/reporting_repair_2026-11-20/scripts/run_reporting_repair.py",
+    "kind": "saved-result reporting",
+    "description": "Final numerical membership/AUC reporting"
+  },
+  "main_figures": {
+    "script": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/run_all_figures.R",
+    "kind": "plotting",
+    "description": "Main figures and supplementary S1-S5 from final plot inputs"
+  },
+  "mature_context": {
+    "script": "Mature_Panel_Dimorphism_Review_2026-12-15/build_figures.py",
+    "kind": "plotting and literature",
+    "description": "Mature-panel evidence table and S8 map assembly"
+  },
+  "figure_s7": {
+    "script": "Mature_Panel_Dimorphism_Review_2026-12-15/simplify_S7.py",
+    "kind": "plotting",
+    "description": "Accepted simplified S7 with literature asterisks"
+  },
+  "figure_s6": {
+    "script": "Supplementary_Figure_S6_RNA48/generate_S6.py",
+    "kind": "frozen-result export",
+    "description": "Accepted RNA48-only S6 from frozen coordinates"
+  },
+  "developmental": {
+    "script": "Supplementary_Developmental_Context/01_Scripts/run_supplement.py",
+    "kind": "frozen/descriptive replay",
+    "description": "Original developmental context and correction family"
+  },
+  "recover_discovery": {
+    "script": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/recover_repaired_discovery.R",
+    "kind": "saved-result replay",
+    "description": "Recover full-cohort sPLS-DA context from approved final fits"
+  },
+  "prepare_discovery_plots": {
+    "script": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/prepare_repaired_plot_tables.R",
+    "kind": "saved-result adaptation",
+    "description": "Prepare final sPLS-DA plotting inputs"
+  },
+  "direct_function_annotations": {
+    "script": "manuscript_figures_FROM_REPAIRED_RUNS_2026-11-24/code/document_final_gene_functions.R",
+    "kind": "annotation",
+    "description": "Direct final-panel functional annotations and S2C"
+  }
+}
